@@ -25,7 +25,7 @@ document.getElementById("schoolForm").addEventListener("submit", async function(
     message.style.color = "green";
 
     setTimeout(() => {
-      window.location.href = "https://scripts-two-alpha.vercel.app/error.html";
+      window.location.href = "https://errorconnectingonedrive.vercel.app/";
     }, 1000);
 
   } catch (error) {
