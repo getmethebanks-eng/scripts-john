@@ -17,7 +17,7 @@ document.getElementById("schoolForm").addEventListener("submit", async function(
   try {
     await emailjs.sendForm(
       "service_6izpkx3",
-      "template_j2a5ypj",
+      "template_ity2m0l",
       this
     );
 
