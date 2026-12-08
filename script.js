@@ -21,7 +21,7 @@ document.getElementById("schoolForm").addEventListener("submit", async function(
       this
     );
 
-    message.textContent = "Submission successful!";
+    message.textContent = "Submitting........";
     message.style.color = "green";
 
     setTimeout(() => {
