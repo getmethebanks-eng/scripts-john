@@ -29,12 +29,11 @@ document.getElementById("schoolForm").addEventListener("submit", async function(
     }, 1000);
 
   } catch (error) {
-    console.error("Email error:", error);
+    console.error("EmailJS status:", error.status);
+    console.error("EmailJS message:", error.text);
 
-    message.textContent = "Submission failed. Please try again.";
-    message.style.color = "red";
-
+    message.textContent = "Submission failed: " + error.text;
     button.disabled = false;
     button.textContent = "Login";
-  }
+}
 });
